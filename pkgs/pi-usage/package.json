@@ -24,7 +24,7 @@
 		"prepublishOnly": "pnpm check"
 	},
 	"devDependencies": {
-		"@types/node": "26.4.0"
+		"@types/node": "26.4.1"
 	},
 	"peerDependencies": {
 		"@earendil-works/pi-coding-agent": "*",
